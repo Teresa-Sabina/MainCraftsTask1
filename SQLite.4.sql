@@ -1,0 +1,1 @@
+SELECT discount, AVG(profit) from Bookie GROUP By discount;

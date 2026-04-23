@@ -1,0 +1,1 @@
+SELECT SUBSTR(orderdate,4,2) as month, SUM(sales) as Total_Sales FROM Bookie GROUP BY month ORDER By month;

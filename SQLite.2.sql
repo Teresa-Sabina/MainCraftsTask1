@@ -1,0 +1,1 @@
+SELECT category, SUM(profit) as Total_Profit from Bookie GROUP BY category ORDER BY Total_Profit DESC LIMIT 5;

@@ -1,0 +1,1 @@
+select region, sum(sales) as total_Sales from Bookie GROUP BY Region;
